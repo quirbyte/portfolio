@@ -93,7 +93,7 @@ def ask_llm(question):
     
     messages = [message_system,message_user]
     
-    response = client.chat.completions.create(model=model,messages=messages)
+    response = client.chat.completions.create(model=model,messages=messages,temperature=0.3)
     return response.choices[0].message.content
 
 app = FastAPI()
