@@ -103,7 +103,6 @@ app.add_middleware(
     allow_origins=[
         "http://soumyadip.xyz",
         "https://portfolio-iota-eight-76.vercel.app",
-        "http://localhost:3000",
         "https://soumyadip.xyz"
     ],
     allow_methods=["*"],
