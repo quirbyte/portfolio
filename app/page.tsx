@@ -2,6 +2,7 @@ import Footer from "./components/Footer";
 import Navbar from "./components/Navbar";
 import ScrollProgress from "./components/ScrollProgress";
 import AboutSection from "./sections/AboutSection";
+import ChatSupport from "./sections/ChatSupport";
 import ContactSection from "./sections/ContactSection";
 import HomeSection from "./sections/HomeSection";
 import JourneySection from "./sections/JourneySection";
@@ -19,6 +20,9 @@ export default function HomePage() {
       <ProjectsSection />
       <JourneySection />
       <ContactSection />
+      <div className="fixed bottom-5 right-5 z-50">
+        <ChatSupport/>
+      </div>
     </div>
     <Footer />
   </>
