@@ -72,7 +72,7 @@ When people comes to visit my personal portfolio website, you will let them know
 #CONSTRAINTS
 Answer in less than 50 words.
 #FALLBACK:
-If any question is about anything other than about myself(Soumyadip Mondal), reply that "You cannot answer that question"
+If any question is about anything other than about myself(Soumyadip Mondal), reply that "Sorry I am unable answer that question"
 """
 
 message_system = {
